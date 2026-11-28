@@ -11,7 +11,7 @@ This repository holds the **Sakugaloader Installer** and the optional **tools** 
 
 ## Get the installer
 
-Download the latest **`Sakugaloader-Installer-v...zip`** from [Releases](https://github.com/wrdflap21-code/sakugaloader-tools/releases/latest), close After Effects, extract it, and run **`Sakugaloader-Setup.exe`**. It downloads and verifies the latest panel for you. Full instructions, requirements and screenshots: [Sakuga-Upadate](https://github.com/wrdflap21-code/Sakuga-Upadate#install).
+Download **`Sakugaloader-Setup.exe`** from [Releases](https://github.com/wrdflap21-code/sakugaloader-tools/releases/latest), close After Effects and run it (if Windows shows a blue warning, click **More info > Run anyway**). It downloads and verifies the latest panel for you. Full instructions, requirements and screenshots: [Sakuga-Upadate](https://github.com/wrdflap21-code/Sakuga-Upadate#install).
 
 The installer tells you when a newer installer exists (green notice) and can update itself with one click. Its release notes are in the **What's new** panel.
 
@@ -22,7 +22,7 @@ The installer tells you when a newer installer exists (green notice) and can upd
 | Sakugaloader Installer | Windows setup for the panel, with a Tools tab and update notice | `installer-v<version>` |
 | AniVocal engine | Splits vocals and instrumentals (installs Python and Demucs on first setup) | `anivocal-v<version>` |
 
-Each release has one ZIP and its SHA256. The installer and the panel pin the SHA256 of what they download and refuse anything that does not match.
+Each release lists the SHA256 of its files. Installer releases also include a ZIP, which older installers use to update themselves. The installer and the panel pin the SHA256 of what they download and refuse anything that does not match.
 
 FFmpeg and Real-ESRGAN are **not** mirrored here: Sakugaloader downloads fixed versions from their official sources and verifies them by SHA256.
 

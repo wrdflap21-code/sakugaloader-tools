@@ -2,27 +2,26 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "1.0.4",
-  "downloadUrl": "https://github.com/wrdflap21-code/sakugaloader-tools/releases/download/installer-v1.0.4/Sakugaloader-Installer-v1.0.4.zip",
-  "sha256": "d67499a5f23ae5f99903e13ac862622f0698c2135fcf7b5a3748987a9d8320f5",
+  "version": "1.0.5",
+  "downloadUrl": "https://github.com/wrdflap21-code/sakugaloader-tools/releases/download/installer-v1.0.5/Sakugaloader-Installer-v1.0.5.zip",
+  "sha256": "2f1d5b1543a0d3dfbea753cf44663968e2ed8e6312c9e66ff28271362cbef7b3",
   "notes": [
-    "FFmpeg is now installed from a fixed version (9.0.2) and verified against a SHA256 stored in the installer, not one fetched from the download server.",
-    "New installs put tools under your user profile (Sakugaloader\\Tools in Local AppData) instead of the root of drive C. If you already have tools in the old folder they keep being used.",
-    "Everything from 1.0.3: What's new panel, latest Sakugaloader version and one-click Update now."
+    "The installer is now one .exe, with a new design and animations.",
+    "Warns while After Effects is open and asks before removing anything.",
+    "Download progress with Cancel, and a second download method when the first fails.",
+    "New Versions page: restore a backup, install another version, delete old backups.",
+    "Copy log button, free space check, Portuguese, and an entry in Windows Installed apps."
   ],
-  "summary": "Safer tool downloads and a safer default folder for tools.",
+  "summary": "One single file, a new look and many fixes.",
   "sections": [
-    {
-      "title": "Tools",
-      "items": [
-        "FFmpeg is now installed from a fixed version (9.0.2) and verified against a SHA256 stored in the installer, not one fetched from the download server.",
-        "New installs put tools under your user profile (Sakugaloader\\Tools in Local AppData) instead of the root of drive C. If you already have tools in the old folder they keep being used."
-      ]
-    },
     {
       "title": "Installer",
       "items": [
-        "Everything from 1.0.3: What's new panel, latest Sakugaloader version and one-click Update now."
+        "The installer is now one .exe, with a new design and animations.",
+        "Warns while After Effects is open and asks before removing anything.",
+        "Download progress with Cancel, and a second download method when the first fails.",
+        "New Versions page: restore a backup, install another version, delete old backups.",
+        "Copy log button, free space check, Portuguese, and an entry in Windows Installed apps."
       ]
     }
   ]
