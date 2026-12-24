@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "1.0.5",
-  "downloadUrl": "https://github.com/wrdflap21-code/sakugaloader-tools/releases/download/installer-v1.0.5/Sakugaloader-Installer-v1.0.5.zip",
-  "sha256": "2f1d5b1543a0d3dfbea753cf44663968e2ed8e6312c9e66ff28271362cbef7b3",
-  "notes": [
-    "The installer is now one .exe, with a new design and animations.",
-    "Warns while After Effects is open and asks before removing anything.",
-    "Download progress with Cancel, and a second download method when the first fails.",
-    "New Versions page: restore a backup, install another version, delete old backups.",
-    "Copy log button, free space check, Portuguese, and an entry in Windows Installed apps."
-  ],
-  "summary": "One single file, a new look and many fixes.",
+  "version": "1.1.0",
+  "downloadUrl": "https://github.com/wrdflap21-code/sakugaloader-tools/releases/download/installer-v1.1.0/Sakugaloader-Installer-v1.1.0.zip",
+  "sha256": "9a3076990af7a38c23483be5c8d9700fe4a1cc3432d4281294d14d551b53005d",
+  "summary": "New look, and one installer for After Effects 2018 to 2027.",
   "sections": [
     {
-      "title": "Installer",
+      "title": "New",
       "items": [
-        "The installer is now one .exe, with a new design and animations.",
-        "Warns while After Effects is open and asks before removing anything.",
-        "Download progress with Cancel, and a second download method when the first fails.",
-        "New Versions page: restore a backup, install another version, delete old backups.",
-        "Copy log button, free space check, Portuguese, and an entry in Windows Installed apps."
+        "New look, with After Effects and the tools on one page.",
+        "After Effects 2018 to 2027: each one gets the right version of the panel by itself.",
+        "Uninstall page: remove only the tools you choose, or everything.",
+        "Real-CUGAN is in the list of tools.",
+        "Updates page, with what changed in each version."
+      ]
+    },
+    {
+      "title": "Changed",
+      "items": [
+        "New icon.",
+        "The panel and the tools install together, with one progress bar and Cancel."
       ]
     }
   ]
