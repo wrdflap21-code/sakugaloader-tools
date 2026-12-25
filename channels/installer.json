@@ -2,26 +2,22 @@
   "schemaVersion": 1,
   "channel": "stable",
   "published": true,
-  "version": "1.1.0",
-  "downloadUrl": "https://github.com/wrdflap21-code/sakugaloader-tools/releases/download/installer-v1.1.0/Sakugaloader-Installer-v1.1.0.zip",
-  "sha256": "9a3076990af7a38c23483be5c8d9700fe4a1cc3432d4281294d14d551b53005d",
-  "summary": "New look, and one installer for After Effects 2018 to 2027.",
+  "version": "1.1.1",
+  "downloadUrl": "https://github.com/wrdflap21-code/sakugaloader-tools/releases/download/installer-v1.1.1/Sakugaloader-Installer-v1.1.1.zip",
+  "sha256": "5f8037f11dd3f390daff5d570a8c733f4d3eaa90a06ba16cc713ebe9b1d4ea6d",
+  "summary": "Smaller installer, with a loading animation.",
   "sections": [
     {
       "title": "New",
       "items": [
-        "New look, with After Effects and the tools on one page.",
-        "After Effects 2018 to 2027: each one gets the right version of the panel by itself.",
-        "Uninstall page: remove only the tools you choose, or everything.",
-        "Real-CUGAN is in the list of tools.",
-        "Updates page, with what changed in each version."
+        "Reinstall and Uninstall buttons for the panel on the Install page."
       ]
     },
     {
       "title": "Changed",
       "items": [
-        "New icon.",
-        "The panel and the tools install together, with one progress bar and Cancel."
+        "A loading animation while the installer checks this PC, instead of the page changing as it opens.",
+        "Much smaller file: the background video is no longer inside the installer."
       ]
     }
   ]
